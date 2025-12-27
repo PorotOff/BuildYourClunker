@@ -1,0 +1,35 @@
+{
+    "version": 1,
+    "name": "InputSystem",
+    "maps": [
+        {
+            "name": "Workshop",
+            "id": "7e19f52b-de3f-452a-8003-7ea99d49f7e9",
+            "actions": [
+                {
+                    "name": "DoubleClick",
+                    "type": "Button",
+                    "id": "b2e99faa-022b-4335-8e5a-c6ca2ea6abca",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "76a5211c-772f-4ae7-b0fd-6832664dffc1",
+                    "path": "<Pointer>/press",
+                    "interactions": "MultiTap",
+                    "processors": "",
+                    "groups": "",
+                    "action": "DoubleClick",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
